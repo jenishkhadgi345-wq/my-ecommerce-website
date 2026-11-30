@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Checkout | Shutterhouse</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body id="top">
+
+    <div class="announce">
+      <p>
+        Free delivery over Rs. 2,000 &bull; 90-day guarantee on every camera &bull; Use code SAVE10
+        for 10% off your first order
+      </p>
+    </div>
+
+    <header class="site-header">
+      <div class="wrap bar">
+        <a class="logo" href="index.html">Shutterhouse</a>
+        <form class="search" role="search" action="products.html">
+          <input type="search" name="q" placeholder="Search cameras, lenses, film" aria-label="Search the shop">
+          <button class="btn btn-primary" type="submit">Search</button>
+        </form>
+        <nav aria-label="Main">
+          <ul class="nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Shop</a></li>
+            <li class="has-menu">
+              <a href="products.html" aria-haspopup="true">Categories &#9662;</a>
+              <ul class="menu">
+                <li><a href="products.html">Cameras</a></li>
+                <li><a href="products.html">Lenses</a></li>
+                <li><a href="products.html">Film</a></li>
+                <li><a href="products.html">Bags</a></li>
+                <li><a href="products.html">Accessories</a></li>
+              </ul>
+            </li>
+            <li>
+              <a class="cart" href="cart.html" aria-label="Cart, 3 items">&#128722; Cart<span class="badge">3</span></a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="wrap section">
+        <h1>Checkout</h1>
+        <div class="split">
+          <div>
+            <div class="login card-box">
+              <h2>Returning customer?</h2>
+              <form action="checkout.html">
+                <div class="field">
+                  <label for="le">Email</label>
+                  <input id="le" name="le" type="email" required>
+                </div>
+                <div class="field">
+                  <label for="lp">Password</label>
+                  <input id="lp" name="lp" type="password" minlength="6" required>
+                </div>
+                <button class="btn btn-outline" type="submit">Log in</button>
+              </form>
+            </div>
+            <form class="checkout" action="thank-you.html">
+              <fieldset>
+                <legend>Contact details</legend>
+                <div class="fields">
+                  <div class="field">
+                    <label for="name">Full name</label>
+                    <input id="name" name="name" type="text" required minlength="3" autocomplete="name">
+                  </div>
+                  <div class="field">
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" required autocomplete="email">
+                  </div>
+                  <div class="field">
+                    <label for="phone">Phone</label>
+                    <input id="phone" name="phone" type="tel" required pattern="9[78][0-9]{8}" maxlength="10" placeholder="98XXXXXXXX">
+                  </div>
+                </div>
+              </fieldset>
+              <fieldset>
+                <legend>Shipping address</legend>
+                <div class="fields">
+                  <div class="field">
+                    <label for="prov">Province</label>
+                    <select id="prov" name="prov" required>
+                      <option value="">Choose province</option>
+                      <option>Koshi</option>
+                      <option>Madhesh</option>
+                      <option>Bagmati</option>
+                      <option>Gandaki</option>
+                      <option>Lumbini</option>
+                      <option>Karnali</option>
+                      <option>Sudurpashchim</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="city">City</label>
+                    <input id="city" name="city" type="text" required>
+                  </div>
+                  <div class="field">
+                    <label for="addr">Street address</label>
+                    <input id="addr" name="addr" type="text" required>
+                  </div>
+                  <div class="field">
+                    <label for="zip">Postal code</label>
+                    <input id="zip" name="zip" type="text" pattern="[0-9]{5}" maxlength="5">
+                  </div>
+                </div>
+              </fieldset>
+              <fieldset>
+                <legend>Payment method</legend>
+                <div class="pays">
+                  <label class="pay">
+                    <input type="radio" name="pay" value="cod" checked> Cash on Delivery
+                  </label>
+                  <label class="pay"><input type="radio" name="pay" value="esewa"> eSewa</label>
+                  <label class="pay"><input type="radio" name="pay" value="khalti"> Khalti</label>
+                  <label class="pay"><input type="radio" name="pay" value="card"> Card</label>
+                </div>
+                <div class="field">
+                  <label for="card">Card number (if paying by card)</label>
+                  <input id="card" name="card" type="text" inputmode="numeric" pattern="[0-9 ]{13,19}" maxlength="19" placeholder="1234 5678 9012 3456">
+                </div>
+              </fieldset>
+              <button class="btn btn-primary" type="submit">Place Order</button>
+            </form>
+          </div>
+          <aside class="summary" aria-label="Order summary">
+            <h2>Your Order</h2>
+            <ul class="lines">
+              <li>
+                <span>Kestrel K1 SLR &times; 1</span>
+                <span>Rs. 15,000</span>
+              </li>
+              <li>
+                <span>Rangefinder RF-3 &times; 1</span>
+                <span>Rs. 26,000</span>
+              </li>
+              <li>
+                <span>Colour 400 Film, 3 pack &times; 2</span>
+                <span>Rs. 7,200</span>
+              </li>
+            </ul>
+            <dl>
+              <dt>Shipping</dt>
+              <dd>Free</dd>
+              <dt class="total">Total</dt>
+              <dd class="total">Rs. 48,200</dd>
+            </dl>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="foot-grid">
+          <section>
+            <h2>About Shutterhouse</h2>
+            <p>
+              We restore and sell film cameras in Kathmandu. Every body is tested, cleaned and
+              guaranteed for 90 days.
+            </p>
+          </section>
+          <section>
+            <h2>Quick Links</h2>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="products.html">Shop</a></li>
+              <li><a href="cart.html">Cart</a></li>
+              <li><a href="checkout.html">Checkout</a></li>
+            </ul>
+          </section>
+          <section>
+            <h2>Customer Service</h2>
+            <ul>
+              <li><a href="#top">Delivery</a></li>
+              <li><a href="#top">Returns</a></li>
+              <li><a href="#top">Warranty</a></li>
+              <li><a href="#top">Contact us</a></li>
+            </ul>
+          </section>
+          <section>
+            <h2>Newsletter</h2>
+            <form action="#top">
+              <label for="nl">Get new arrivals by email</label>
+              <input id="nl" type="email" placeholder="you@example.com" required>
+              <button class="btn btn-primary" type="submit">Subscribe</button>
+            </form>
+          </div>
+        </div>
+        <p class="copy">
+          &copy; 2026 Shutterhouse. Demo store, no real orders. <a href="#top">Back to top</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Shopping cart | Shutterhouse</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body id="top">
+
+    <div class="announce">
+      <p>
+        Free delivery over Rs. 2,000 &bull; 90-day guarantee on every camera &bull; Use code SAVE10
+        for 10% off your first order
+      </p>
+    </div>
+
+    <header class="site-header">
+      <div class="wrap bar">
+        <a class="logo" href="index.html">Shutterhouse</a>
+        <form class="search" role="search" action="products.html">
+          <input type="search" name="q" placeholder="Search cameras, lenses, film" aria-label="Search the shop">
+          <button class="btn btn-primary" type="submit">Search</button>
+        </form>
+        <nav aria-label="Main">
+          <ul class="nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Shop</a></li>
+            <li class="has-menu">
+              <a href="products.html" aria-haspopup="true">Categories &#9662;</a>
+              <ul class="menu">
+                <li><a href="products.html">Cameras</a></li>
+                <li><a href="products.html">Lenses</a></li>
+                <li><a href="products.html">Film</a></li>
+                <li><a href="products.html">Bags</a></li>
+                <li><a href="products.html">Accessories</a></li>
+              </ul>
+            </li>
+            <li>
+              <a class="cart" href="cart.html" aria-label="Cart, 3 items">&#128722; Cart<span class="badge">3</span></a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="wrap section">
+        <h1>Shopping Cart</h1>
+        <div class="split">
+          <div>
+            <div class="scroll">
+              <table class="cart-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Product</th>
+                    <th scope="col">Price</th>
+                    <th scope="col">Quantity</th>
+                    <th scope="col">Subtotal</th>
+                    <th scope="col">Remove</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td data-label="Product">
+                      <div class="prod">
+                        <img src="images/p1.svg" alt="Kestrel K1 SLR" width="400" height="320">
+                        <a href="product-detail.html">Kestrel K1 SLR</a>
+                      </div>
+                    </td>
+                    <td data-label="Price">Rs. 15,000</td>
+                    <td data-label="Quantity">
+                      <input type="number" min="1" max="9" value="1" aria-label="Quantity of Kestrel K1 SLR">
+                    </td>
+                    <td data-label="Subtotal">Rs. 15,000</td>
+                    <td data-label="Remove">
+                      <a class="remove" href="cart.html" aria-label="Remove Kestrel K1 SLR">&#10005;</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-label="Product">
+                      <div class="prod">
+                        <img src="images/p4.svg" alt="Rangefinder RF-3" width="400" height="320">
+                        <a href="product-detail.html">Rangefinder RF-3</a>
+                      </div>
+                    </td>
+                    <td data-label="Price">Rs. 26,000</td>
+                    <td data-label="Quantity">
+                      <input type="number" min="1" max="9" value="1" aria-label="Quantity of Rangefinder RF-3">
+                    </td>
+                    <td data-label="Subtotal">Rs. 26,000</td>
+                    <td data-label="Remove">
+                      <a class="remove" href="cart.html" aria-label="Remove Rangefinder RF-3">&#10005;</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-label="Product">
+                      <div class="prod">
+                        <img src="images/p7.svg" alt="Colour 400 Film, 3 pack" width="400" height="320">
+                        <a href="product-detail.html">Colour 400 Film, 3 pack</a>
+                      </div>
+                    </td>
+                    <td data-label="Price">Rs. 3,600</td>
+                    <td data-label="Quantity">
+                      <input type="number" min="1" max="9" value="2" aria-label="Quantity of Colour 400 Film, 3 pack">
+                    </td>
+                    <td data-label="Subtotal">Rs. 7,200</td>
+                    <td data-label="Remove">
+                      <a class="remove" href="cart.html" aria-label="Remove Colour 400 Film, 3 pack">&#10005;</a>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <form class="coupon" action="cart.html">
+              <label for="code">Coupon code</label>
+              <input id="code" name="code" type="text" placeholder="SAVE10">
+              <button class="btn btn-outline" type="submit">Apply</button>
+            </form>
+          </div>
+          <aside class="summary" aria-label="Order summary">
+            <h2>Order Summary</h2>
+            <dl>
+              <dt>Subtotal</dt>
+              <dd>Rs. 48,200</dd>
+              <dt>Shipping</dt>
+              <dd>Free</dd>
+              <dt>Discount</dt>
+              <dd>- Rs. 0</dd>
+              <dt class="total">Total</dt>
+              <dd class="total">Rs. 48,200</dd>
+            </dl>
+            <a class="btn btn-primary block" href="checkout.html">Checkout</a>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="foot-grid">
+          <section>
+            <h2>About Shutterhouse</h2>
+            <p>
+              We restore and sell film cameras in Kathmandu. Every body is tested, cleaned and
+              guaranteed for 90 days.
+            </p>
+          </section>
+          <section>
+            <h2>Quick Links</h2>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="products.html">Shop</a></li>
+              <li><a href="cart.html">Cart</a></li>
+              <li><a href="checkout.html">Checkout</a></li>
+            </ul>
+          </section>
+          <section>
+            <h2>Customer Service</h2>
+            <ul>
+              <li><a href="#top">Delivery</a></li>
+              <li><a href="#top">Returns</a></li>
+              <li><a href="#top">Warranty</a></li>
+              <li><a href="#top">Contact us</a></li>
+            </ul>
+          </section>
+          <section>
+            <h2>Newsletter</h2>
+            <form action="#top">
+              <label for="nl">Get new arrivals by email</label>
+              <input id="nl" type="email" placeholder="you@example.com" required>
+              <button class="btn btn-primary" type="submit">Subscribe</button>
+            </form>
+          </section>
+        </div>
+        <p class="copy">
+          &copy; 2026 Shutterhouse. Demo store, no real orders. <a href="#top">Back to top</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
