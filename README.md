@@ -35,7 +35,7 @@ This project is an e-commerce website developed using HTML5 and CSS3 as part of 
 - images/ for website images
 
 ## Author
-Your Name
+Jenish Khadgi
 
 ## Purpose
 Created for the HTML and CSS final assignment.
